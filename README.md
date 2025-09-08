@@ -1,2 +1,9 @@
-# codershanto
-I am A Responsive Web Developer
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="refresh" content="0; url=https://yourlink.com" />
+</head>
+<body>
+  <p>Redirecting...</p>
+</body>
+</html>
